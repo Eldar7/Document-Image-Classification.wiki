@@ -1,0 +1,12 @@
+Welcome to the Document-Image-Classification wiki!
+
+Статьи:
+
+* [Convolutional Neural Networks for Document Image Classification](https://pdfs.semanticscholar.org/3b57/85ca3c29c963ae396c2f94ba1a805c787cc8.pdf)
+* [Analysis of Convolutional Neural Networks for Document Image Classification](https://arxiv.org/abs/1708.03273)
+
+
+Датасеты:
+
+* [NIST Special Database 6 NIST Structured Forms Reference Set of Binary Images II (SFRS2)](https://www.nist.gov/srd/nist-special-database-6)
+* [Tobacco800 Complex Document Image Database and Groundtruth](http://www.umiacs.umd.edu/~zhugy/tobacco800.html)
