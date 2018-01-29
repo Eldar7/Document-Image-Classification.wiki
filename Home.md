@@ -4,6 +4,7 @@ Welcome to the Document-Image-Classification wiki!
 
 * [Convolutional Neural Networks for Document Image Classification](https://pdfs.semanticscholar.org/3b57/85ca3c29c963ae396c2f94ba1a805c787cc8.pdf)
 * [Analysis of Convolutional Neural Networks for Document Image Classification](https://arxiv.org/abs/1708.03273)
+* [DOCUMENT AND NATURAL IMAGE APPLICATIONS OF DEEP LEARNING](https://drum.lib.umd.edu/handle/1903/17042)
 
 
 Датасеты:
