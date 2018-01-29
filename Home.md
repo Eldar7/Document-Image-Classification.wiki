@@ -10,3 +10,9 @@ Welcome to the Document-Image-Classification wiki!
 
 * [NIST Special Database 6 NIST Structured Forms Reference Set of Binary Images II (SFRS2)](https://www.nist.gov/srd/nist-special-database-6)
 * [Tobacco800 Complex Document Image Database and Groundtruth](http://www.umiacs.umd.edu/~zhugy/tobacco800.html)
+
+Forms:
+
+* https://www.irs.gov/pub/irs-pdf/f1040.pdf
+* https://www.irs.gov/pub/irs-pdf/f2441.pdf
+* https://www.irs.gov/pub/irs-pdf/f4562.pdf
