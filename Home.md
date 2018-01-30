@@ -19,4 +19,4 @@ Forms:
 * https://www.irs.gov/pub/irs-pdf/f4562.pdf
 
 Документы:
-* https://docs.google.com/document/d/16yMOTtYopMTV8LQfR3uH42CsX3mi6mp4HodBUD48mbM/edit?usp=sharing
+* https://docs.google.com/document/d/16yMOTtYopMTV8LQfR3uH42CsX3mi6mp4HodBUD48mbM/edit?usp=sharing - Паспорт проекта.
